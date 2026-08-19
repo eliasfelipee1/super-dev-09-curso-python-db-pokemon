@@ -1,0 +1,45 @@
+# Criar .gitignore para projeto python com fatsapi e venv chamado env
+# Ambiente virtual
+env/
+venv/
+.venv/
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Arquivos de configuração local
+.env
+.env.*
+!.env.example
+
+# IDEs e editores
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Testes e cobertura
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+
+# Builds / distribuição
+build/
+dist/
+*.egg-info/
+
+# Banco de dados local
+*.sqlite3
+*.db
+
+
+
+
+
