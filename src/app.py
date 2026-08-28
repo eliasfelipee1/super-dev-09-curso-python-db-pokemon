@@ -8,7 +8,7 @@ import sys
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 from src.controllers import calculadora_controller, categoria_controller
-
+    
 # swagger => http://localhost:8000/docs
 
 app = FastAPI(
@@ -19,6 +19,8 @@ app = FastAPI(
 
 app.include_router(calculadora_controller.router)
 app.include_router(categoria_controller.router)
+
+
 
 
 
